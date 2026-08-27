@@ -1,6 +1,6 @@
 
 
-<h2 data-importer="text" align="left">Hi 👋! Hola mi nombre es Luiger Dalieth.</h2>
+<h2 data-importer="text" align="left">Hi 👋! Mi nombre es Luiger Dalieth.</h2>
 
 ###
 
